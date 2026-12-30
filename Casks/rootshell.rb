@@ -1,6 +1,6 @@
 cask "rootshell" do
-  version "1.0.22,203"
-  sha256 "4b70be3f4639254bd5d261afb9b4ee9cb0dbe7b6fb0c18140d8cf82aeb83da7c"
+  version "1.0.22,204"
+  sha256 "81de478686af9ecbbef95e13e141310df8a3e86ddc77791fd81ca7c9988dda48"
 
   url "https://www.rootshell.com/downloads/rootshell-macos-#{version.before_comma}-#{version.after_comma}.tar.xz"
   name "rootshell"
